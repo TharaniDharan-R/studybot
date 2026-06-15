@@ -1,70 +1,114 @@
-# Getting Started with Create React App
+📚 StudyBot — AI-Powered Study Assistant
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack AI chatbot that answers academic questions with clear, step-by-step explanations. Built with React.js and Node.js/Express, powered by Groq's LLaMA 3.3 70B model for fast and intelligent responses.
 
-## Available Scripts
 
-In the project directory, you can run:
+🚀 Features
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+💬 Multi-turn conversation with context-aware responses
+🧠 Powered by Groq API (LLaMA 3.3 70B) for fast AI responses
+📝 Custom markdown renderer for clean, formatted answers
+💡 Suggested questions for quick topic exploration
+⚡ Real-time typing indicator and smooth auto-scroll
+🔒 Secure API key handling with environment variables
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+🛠️ Tech Stack
 
-### `npm run build`
+LayerTechnologyFrontendReact.js, CSS-in-JSBackendNode.js, Express.jsAI ModelGroq API (LLaMA 3.3 70B)Securitydotenv, CORS
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+📁 Project Structure
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+study-bot/
+├── public/
+├── src/
+│   ├── App.js          # Main chat UI with markdown renderer
+│   ├── App.css
+│   └── index.js
+├── server.js           # Express backend with Groq API
+├── .env                # API keys (not committed)
+├── .gitignore
+└── package.json
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+⚙️ Getting Started
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Prerequisites
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Node.js v18+
+Groq API Key → console.groq.com
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Installation
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
+Clone the repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
+bash   git clone https://github.com/your-username/study-bot.git
+   cd study-bot
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-### Making a Progressive Web App
+Install dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-### Advanced Configuration
+bash   npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
+Set up environment variables
+Create a .env file in the root folder:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-### `npm run build` fails to minify
+   GROQ_API_KEY=your_groq_api_key_here
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+Start the backend server
+
+
+bash   node server.js
+
+You should see:
+
+   ✅ Study Bot server running on http://localhost:5000
+   🔑 Groq API Key loaded: Yes ✅
+
+
+Start the React frontend (in a new terminal)
+
+
+bash   npm start
+
+
+Open http://localhost:3000 in your browser 🎉
+
+
+
+🔑 Environment Variables
+
+VariableDescriptionGROQ_API_KEYYour Groq API key from console.groq.com
+
+
+📸 Screenshots
+
+
+Add your app screenshots here
+
+
+
+
+🙌 Acknowledgements
+
+
+Groq for blazing fast LLM inference
+Meta LLaMA for the open-source model
+Create React App for project bootstrapping
+
+
+
+📄 License
+
+This project is open source and available under the MIT License.
