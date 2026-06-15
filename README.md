@@ -23,14 +23,23 @@ LayerTechnologyFrontendReact.js, CSS-in-JSBackendNode.js, Express.jsAI ModelGroq
 📁 Project Structure
 
 study-bot/
+
 ├── public/
+
 ├── src/
+
 │   ├── App.js          # Main chat UI with markdown renderer
+
 │   ├── App.css
+
 │   └── index.js
+
 ├── server.js           # Express backend with Groq API
+
 ├── .env                # API keys (not committed)
+
 ├── .gitignore
+
 └── package.json
 
 
